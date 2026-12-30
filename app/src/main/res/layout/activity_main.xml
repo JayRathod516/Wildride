@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <com.example.wildride.GameView android:id="@+id/game" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <ImageButton android:id="@+id/left" android:layout_width="84dp" android:layout_height="84dp" android:layout_gravity="bottom|start" android:layout_marginStart="24dp" android:layout_marginBottom="18dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_left" android:scaleType="fitCenter" android:padding="16dp" android:contentDescription="left" />
+    <ImageButton android:id="@+id/right" android:layout_width="84dp" android:layout_height="84dp" android:layout_gravity="bottom|start" android:layout_marginStart="124dp" android:layout_marginBottom="18dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_right" android:scaleType="fitCenter" android:padding="16dp" android:contentDescription="right" />
+    <ImageButton android:id="@+id/gas" android:layout_width="96dp" android:layout_height="96dp" android:layout_gravity="bottom|end" android:layout_marginEnd="24dp" android:layout_marginBottom="18dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_gas" android:scaleType="fitCenter" android:padding="19dp" android:contentDescription="gas" />
+    <ImageButton android:id="@+id/brake" android:layout_width="76dp" android:layout_height="76dp" android:layout_gravity="bottom|end" android:layout_marginEnd="136dp" android:layout_marginBottom="18dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_brake" android:scaleType="fitCenter" android:padding="15dp" android:contentDescription="brake" />
+    <ImageButton android:id="@+id/reverse" android:layout_width="60dp" android:layout_height="60dp" android:layout_gravity="bottom|end" android:layout_marginEnd="42dp" android:layout_marginBottom="128dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_reverse" android:scaleType="fitCenter" android:padding="12dp" android:contentDescription="reverse" />
+    <ImageButton android:id="@+id/reset" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="top|end" android:layout_marginTop="12dp" android:layout_marginEnd="150dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_reset" android:scaleType="fitCenter" android:padding="8dp" android:contentDescription="reset" />
+    <ImageButton android:id="@+id/camera" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="top|end" android:layout_marginTop="12dp" android:layout_marginEnd="202dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_camera" android:scaleType="fitCenter" android:padding="8dp" android:contentDescription="camera" />
+    <ImageButton android:id="@+id/sound" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="top|end" android:layout_marginTop="12dp" android:layout_marginEnd="254dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_sound" android:scaleType="fitCenter" android:padding="8dp" android:contentDescription="sound" />
+    <ImageButton android:id="@+id/time" android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="top|end" android:layout_marginTop="12dp" android:layout_marginEnd="306dp"
+        android:background="@drawable/glass" android:src="@drawable/ic_time" android:scaleType="fitCenter" android:padding="8dp" android:contentDescription="time" />
+</FrameLayout>
